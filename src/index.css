@@ -1276,3 +1276,74 @@ a {
 .ex-list {
   list-style: disc;
 }
+
+/* Private AI project page */
+.article-sec .pai-path {
+  list-style: none;
+  padding: 0;
+  margin-top: 8px;
+  gap: 0;
+  background: var(--ink);
+  color: var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.pai-path li {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 22px;
+  min-width: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+.pai-path li:first-child {
+  border-top: 0;
+}
+.pai-path li:last-child {
+  background: var(--amber);
+  color: var(--ink);
+}
+.pai-path h3,
+.pai-data h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+.pai-path p {
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.pai-data {
+  display: grid;
+  gap: 28px;
+}
+.pai-data > div {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+@media (min-width: 760px) {
+  .article-sec .pai-path {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .pai-path li {
+    border-top: 0;
+    border-left: 1px solid rgba(255, 255, 255, 0.16);
+  }
+  .pai-path li:first-child {
+    border-left: 0;
+  }
+  .pai-data {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+  }
+}
+.work-row dd a {
+  color: var(--cobalt);
+  text-underline-offset: 4px;
+}
+.pai ul {
+  list-style: disc;
+}
+.pai-data h3 {
+  margin-top: 6px;
+}

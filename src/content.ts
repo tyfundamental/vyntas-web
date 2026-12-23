@@ -29,6 +29,7 @@ const es = {
   },
   work: {
     title: 'Qué vas a encontrar aquí',
+    privateLink: 'El proyecto que preparo',
     items: [
       {
         name: 'Pruebas',
@@ -190,6 +191,7 @@ const en: typeof es = {
   },
   work: {
     title: 'What you’ll find here',
+    privateLink: 'The project I’m preparing',
     items: [
       {
         name: 'Tests',

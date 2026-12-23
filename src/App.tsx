@@ -7,9 +7,10 @@ import Legal from './Legal'
 import Article from './Article'
 import { LINKEDIN } from './pages'
 import { NavierStokes, Riemann } from './Explainers'
+import PrivateAI from './PrivateAI'
 
-type Page = 'home' | 'fundador' | 'aviso-legal' | 'privacidad' | 'experimento-iberdrola' | 'navier-stokes' | 'riemann'
-const PAGES: Page[] = ['fundador', 'aviso-legal', 'privacidad', 'experimento-iberdrola', 'navier-stokes', 'riemann']
+type Page = 'home' | 'fundador' | 'aviso-legal' | 'privacidad' | 'experimento-iberdrola' | 'navier-stokes' | 'riemann' | 'ia-privada'
+const PAGES: Page[] = ['fundador', 'aviso-legal', 'privacidad', 'experimento-iberdrola', 'navier-stokes', 'riemann', 'ia-privada']
 
 function pageFromHash(): Page {
   const h = window.location.hash.slice(1) as Page
@@ -95,6 +96,7 @@ export default function App() {
         {page === 'experimento-iberdrola' && <Article lang={lang} />}
         {page === 'navier-stokes' && <NavierStokes lang={lang} />}
         {page === 'riemann' && <Riemann lang={lang} />}
+        {page === 'ia-privada' && <PrivateAI lang={lang} />}
         {page === 'home' && (
           <>
         <section className="hero wrap" id="top">
@@ -116,10 +118,18 @@ export default function App() {
         <section className="work wrap" id="trabajo">
           <h2>{t.work.title}</h2>
           <dl>
-            {t.work.items.map((it) => (
+            {t.work.items.map((it, i) => (
               <div className="work-row" key={it.name}>
                 <dt>{it.name}</dt>
-                <dd>{it.text}</dd>
+                <dd>
+                  {it.text}
+                  {i === t.work.items.length - 1 && (
+                    <>
+                      {' '}
+                      <a href="#ia-privada">{t.work.privateLink}</a>
+                    </>
+                  )}
+                </dd>
               </div>
             ))}
           </dl>

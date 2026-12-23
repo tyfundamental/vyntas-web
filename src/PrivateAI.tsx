@@ -4,24 +4,24 @@ import Newsletter from './Newsletter'
 const es = {
   back: 'Volver al inicio',
   kicker: 'Proyecto en preparación',
-  title: 'Una IA potente que no guarda tus conversaciones',
-  lead: 'Modelos abiertos con muchas menos restricciones que los asistentes habituales, en un chat sencillo y en servidores en España. Hablas con libertad y lo que dices se queda contigo.',
+  title: 'Una IA que no guarda lo que le cuentas',
+  lead: 'Modelos abiertos con muchas menos restricciones que los asistentes habituales, en un chat sencillo y en servidores en España.',
   cta: 'Quiero ser de los primeros',
   subject: 'Quiero probar la IA privada de Vyntas',
-  pathTitle: 'Privada por diseño',
+  pathTitle: 'Cómo funciona',
   path: [
     { h: 'Preguntas', p: 'Tu historial se queda en tu dispositivo, no en el nuestro.' },
     { h: 'Responde', p: 'Un modelo abierto trabaja para ti en un servidor en España.' },
     { h: 'Se borra', p: 'Al terminar, la conversación desaparece del servidor.' },
   ],
-  whyTitle: 'Qué la hace distinta',
+  whyTitle: 'Qué incluye',
   why: [
     { h: 'Conversaciones que no se guardan', p: 'Ni para leerlas ni para entrenar modelos. Solo se conserva lo necesario para llevar tu cuenta: tus datos de acceso, los pagos y cuánto usas el servicio.' },
     { h: 'Muchas menos restricciones', p: 'Usará modelos abiertos que responden donde otros se niegan: novela negra, temas polémicos, preguntas incómodas. Sin sermones y sin rodeos.' },
     { h: 'Tú eliges el modelo', p: 'Varios modelos abiertos en un mismo sitio, para no depender de una sola empresa.' },
     { h: 'Hecha en España', p: 'Servidores aquí, atención en español y las garantías de privacidad europeas.' },
   ],
-  stateTitle: 'Ayuda a ponerla en marcha',
+  stateTitle: 'La campaña',
   state: [
     'El diseño y el presupuesto están hechos, y lo siguiente es el prototipo. Para pagar los servidores preparo una campaña de financiación colectiva: quien participe recibirá acceso al servicio.',
     'Déjame tu correo y te aviso el día que abra.',
@@ -34,24 +34,24 @@ const es = {
 const en: typeof es = {
   back: 'Back to home',
   kicker: 'Project in preparation',
-  title: 'A powerful AI that doesn’t store your conversations',
-  lead: 'Open models with far fewer restrictions than the usual assistants, in a simple chat on servers in Spain. You speak freely, and what you say stays with you.',
+  title: 'An AI that doesn’t keep what you tell it',
+  lead: 'Open models with far fewer restrictions than the usual assistants, in a simple chat on servers in Spain.',
   cta: 'I want to be among the first',
   subject: 'I want to try the Vyntas private AI',
-  pathTitle: 'Private by design',
+  pathTitle: 'How it works',
   path: [
     { h: 'You ask', p: 'Your history stays on your device, not ours.' },
     { h: 'It answers', p: 'An open model works for you on a server in Spain.' },
     { h: 'It’s erased', p: 'When it finishes, the conversation is gone from the server.' },
   ],
-  whyTitle: 'What makes it different',
+  whyTitle: 'What you get',
   why: [
     { h: 'Conversations that aren’t stored', p: 'Not to read them, not to train models. Only what’s needed to run your account is kept: your login details, payments and how much you use the service.' },
     { h: 'Far fewer restrictions', p: 'It will use open models that answer where others refuse: dark fiction, controversial topics, uncomfortable questions. No lecturing, no dodging.' },
     { h: 'You choose the model', p: 'Several open models in one place, so you don’t depend on a single company.' },
     { h: 'Made in Spain', p: 'Servers here, and European privacy safeguards.' },
   ],
-  stateTitle: 'Help get it started',
+  stateTitle: 'The campaign',
   state: [
     'The design and the budget are done, and the prototype comes next. To pay for the servers I’m preparing a crowdfunding campaign: everyone who takes part will get access to the service.',
     'Leave me your email and I’ll let you know the day it opens.',
@@ -64,7 +64,7 @@ const en: typeof es = {
 export default function PrivateAI({ lang }: { lang: Lang }) {
   const t = lang === 'es' ? es : en
   return (
-    <>
+    <div className="pai-page">
       <article className="article pai wrap">
         <a className="back" href="#top">
           {t.back}
@@ -121,6 +121,6 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
         </section>
       </article>
       <Newsletter lang={lang} />
-    </>
+    </div>
   )
 }

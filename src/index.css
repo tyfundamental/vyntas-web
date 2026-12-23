@@ -1551,3 +1551,65 @@ body:has(.pai-page) {
     grid-row: 1;
   }
 }
+.pai-hero {
+  position: relative;
+  margin-top: 20px;
+  background: #15130f;
+  color: #f1efe9;
+}
+.pai-hero img,
+.pai-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.pai-hero-text {
+  padding: 24px 20px 28px;
+}
+.pai .pai-hero h1 {
+  max-width: 11ch;
+  margin-top: 10px;
+}
+.pai-img {
+  margin-bottom: 64px;
+}
+.pai-head {
+  display: grid;
+  gap: 32px;
+  padding-block: 40px 72px;
+}
+.pai-eu {
+  margin: 0 0 14px;
+  display: grid;
+  gap: 20px 48px;
+}
+.pai-eu dt {
+  font-size: 3.4rem;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.pai-eu dd {
+  margin: 0;
+}
+@media (min-width: 860px) {
+  .pai-hero img {
+    height: min(640px, 78vh);
+    object-fit: cover;
+    object-position: 50% 60%;
+  }
+  .pai-hero-text {
+    position: absolute;
+    inset: 0;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: linear-gradient(90deg, rgba(15, 13, 10, 0.72), rgba(15, 13, 10, 0) 62%);
+  }
+  .pai .pai-head {
+    align-items: start;
+  }
+  .pai-eu {
+    grid-template-columns: 1fr 1fr;
+  }
+}

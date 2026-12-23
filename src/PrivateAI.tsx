@@ -9,8 +9,8 @@ type Row = { h: string; p: string }
 const es = {
   back: 'Volver al inicio',
   kicker: 'Proyecto en preparación',
-  title: 'Una IA sin censura que no guarda lo que le cuentas',
-  lead: 'Modelos abiertos, en servidores en España. Preguntas lo que quieras saber y te contesta. Después lo olvida.',
+  title: 'Pregúntale lo que no le preguntarías a nadie',
+  lead: 'Una IA sin censura y sin sermones, que olvida la conversación al terminar. Con modelos abiertos, en servidores en España.',
   facts: [
     { h: '57.000 €', p: 'para ponerla en marcha y mantenerla un año' },
     { h: '950 personas', p: 'hacen falta para conseguirlo' },
@@ -25,6 +25,17 @@ const es = {
         'Le preguntas algo a una IA y te contesta con un sermón. O te dice que mejor hables de otra cosa. Y la conversación se queda guardada en los servidores de una gran empresa.',
         'Quiero hacer lo contrario. Una IA que hable como habla la gente cuando hay confianza: de sexo, de política, de religión, de la muerte, de lo que te quita el sueño. Que escriba un villano que dé miedo de verdad. Que te lleve la contraria si te equivocas. Y que, cuando cierres, no recuerde nada.',
       ],
+    },
+    {
+      t: 'Para qué',
+      list: [
+        { h: 'Pensar en voz alta', p: 'Lo que te ronda a las dos de la mañana y no quieres soltarle a nadie todavía.' },
+        { h: 'Tu gente', p: 'La discusión con tu pareja, el jefe que no te traga, el mensaje que no sabes cómo contestar.' },
+        { h: 'Lo que da vergüenza', p: 'La duda sobre el cuerpo, el dinero o el sexo que nunca has preguntado en voz alta.' },
+        { h: 'Escribir', p: 'Historias con violencia, deseo y personajes despreciables, sin que nadie te las suavice.' },
+        { h: 'Resolver', p: 'El papeleo, el código, la avería, el correo difícil. Lo de todos los días.' },
+      ],
+      note: 'La terapia y la compañía fueron el primer uso de la IA en 2026, según el estudio de Marc Zao-Sanders sobre más de 12.000 casos.',
     },
     {
       t: 'Cómo funciona',
@@ -42,7 +53,14 @@ const es = {
         { h: 'Modelos abiertos', p: 'Publicados para que cualquiera los descargue y los examine. Podrás elegir entre varios, y se añadirán otros más potentes según crezca el proyecto.' },
       ],
     },
-  ] as { t: string; text?: string[]; list?: Row[] }[],
+  ] as { t: string; text?: string[]; list?: Row[]; note?: string }[],
+  euTitle: 'Por qué en España',
+  eu: [
+    { h: '69 %', p: 'de los españoles elegiría un proveedor europeo si ofreciera lo mismo.' },
+    { h: '67 %', p: 'no conoce ninguna alternativa europea a los grandes servicios.' },
+  ] as Row[],
+  euNote: 'Fundación Telefónica, Soberanía digital en Europa 2026.',
+  credit: 'Imágenes ilustrativas generadas con IA.',
   growTitle: 'Hasta dónde puede llegar',
   grow: [
     { h: '57.000 €', p: 'Un servidor dedicado con una GPU, alquilado durante un año.' },
@@ -88,6 +106,7 @@ const es = {
   faqTitle: 'Preguntas',
   faq: [
     { h: '¿Qué quiere decir sin censura?', p: 'Que ninguna empresa decide qué temas son incómodos para ti. El único límite es la ley, no la opinión de nadie.' },
+    { h: '¿Sustituye a un psicólogo o a un médico?', p: 'No. Sirve para ordenar ideas y perder el miedo a preguntar. Para lo serio, un profesional.' },
     { h: '¿En qué punto está?', p: 'Están hechos el diseño y el presupuesto. Lo siguiente es el prototipo.' },
     { h: '¿Pago algo ahora?', p: 'No. Esto es una lista de interesados. Si no hay gente suficiente, el proyecto no arranca y no debes nada.' },
     { h: '¿Cuándo estaría disponible?', p: 'Unos cuatro meses después de cerrar la campaña, según la previsión actual.' },
@@ -99,8 +118,8 @@ const es = {
 const en: typeof es = {
   back: 'Back to home',
   kicker: 'Project in preparation',
-  title: 'An uncensored AI that doesn’t keep what you tell it',
-  lead: 'Open models, on servers in Spain. You ask what you want to know and it answers. Then it forgets.',
+  title: 'Ask it what you wouldn’t ask anyone',
+  lead: 'An uncensored AI that doesn’t lecture and forgets the conversation when it ends. With open models, on servers in Spain.',
   facts: [
     { h: '€57,000', p: 'to launch it and run it for a year' },
     { h: '950 people', p: 'are needed to get there' },
@@ -115,6 +134,17 @@ const en: typeof es = {
         'You ask an AI something and it answers with a lecture. Or it suggests talking about something else. And the conversation stays on a big company’s servers.',
         'I want to do the opposite. An AI that talks the way people do when they trust each other: about sex, politics, religion, death, whatever keeps you up at night. One that writes a villain who is actually frightening. That disagrees when you’re wrong. And that remembers nothing once you close it.',
       ],
+    },
+    {
+      t: 'What for',
+      list: [
+        { h: 'Thinking out loud', p: 'What’s on your mind at two in the morning and you’re not ready to tell anyone.' },
+        { h: 'Your people', p: 'The argument with your partner, the boss who can’t stand you, the message you don’t know how to answer.' },
+        { h: 'The embarrassing stuff', p: 'The question about your body, money or sex that you’ve never asked out loud.' },
+        { h: 'Writing', p: 'Stories with violence, desire and despicable characters, with nobody toning them down.' },
+        { h: 'Getting things done', p: 'Paperwork, code, a breakdown, a difficult email. Everyday things.' },
+      ],
+      note: 'Therapy and companionship were the top use of AI in 2026, according to Marc Zao-Sanders’ study of more than 12,000 cases.',
     },
     {
       t: 'How it works',
@@ -133,6 +163,13 @@ const en: typeof es = {
       ],
     },
   ],
+  euTitle: 'Why in Spain',
+  eu: [
+    { h: '69%', p: 'of Spaniards would choose a European provider if it offered the same.' },
+    { h: '67%', p: 'don’t know of any European alternative to the big services.' },
+  ],
+  euNote: 'Fundación Telefónica, Digital Sovereignty in Europe 2026.',
+  credit: 'Illustrative images generated with AI.',
   growTitle: 'How far it can go',
   grow: [
     { h: '€57,000', p: 'A dedicated server with one GPU, rented for a year.' },
@@ -178,6 +215,7 @@ const en: typeof es = {
   faqTitle: 'Questions',
   faq: [
     { h: 'What does uncensored mean?', p: 'That no company decides which topics are too uncomfortable for you. The only limit is the law, not anyone’s opinion.' },
+    { h: 'Does it replace a therapist or a doctor?', p: 'No. It helps you sort out your thoughts and lose the fear of asking. For serious matters, see a professional.' },
     { h: 'Where does it stand?', p: 'The design and the budget are done. The prototype comes next.' },
     { h: 'Do I pay anything now?', p: 'No. This is a list of interested people. If there aren’t enough, the project doesn’t start and you owe nothing.' },
     { h: 'When would it be available?', p: 'About four months after the campaign closes, on the current plan.' },
@@ -245,12 +283,15 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
         <a className="back" href="#top">
           {t.back}
         </a>
-        <header className="article-head pai-head">
-          <div className="pai-intro">
-            <p className="article-kicker">{t.kicker}</p>
+        <header className="pai-hero">
+          <img src="/ia-privada/movil.jpg" alt="" width={1238} height={692} />
+          <div className="pai-hero-text">
+            <p>{t.kicker}</p>
             <h1>{t.title}</h1>
-            <p className="article-lead">{t.lead}</p>
           </div>
+        </header>
+        <div className="pai-head">
+          <p className="article-lead">{t.lead}</p>
           <div className="pai-panel">
             <dl>
               {t.facts.map((f) => (
@@ -273,7 +314,7 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
             </button>
             <p className="article-small">{t.ctaNote}</p>
           </div>
-        </header>
+        </div>
 
         {t.rows.map((s) => (
           <section className="article-sec" key={s.t}>
@@ -285,9 +326,31 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
                 ))}
               </div>
             )}
-            {s.list && <Rows items={s.list} />}
+            {s.list && (
+              <div>
+                <Rows items={s.list} />
+                {s.note && <p className="article-small">{s.note}</p>}
+              </div>
+            )}
           </section>
         ))}
+
+        <section className="article-sec">
+          <h2>{t.euTitle}</h2>
+          <div>
+            <dl className="pai-eu">
+              {t.eu.map((x) => (
+                <div key={x.h}>
+                  <dt>{x.h}</dt>
+                  <dd>{x.p}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="article-small">{t.euNote}</p>
+          </div>
+        </section>
+
+        <img className="pai-img" src="/ia-privada/servidor.jpg" alt="" width={1238} height={692} loading="lazy" />
 
         <section className="article-sec">
           <h2>{t.growTitle}</h2>
@@ -353,7 +416,10 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
 
         <section className="article-sec">
           <h2>{t.faqTitle}</h2>
-          <Rows items={t.faq} />
+          <div>
+            <Rows items={t.faq} />
+            <p className="article-small">{t.credit}</p>
+          </div>
         </section>
       </article>
     </div>

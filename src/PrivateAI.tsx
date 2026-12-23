@@ -99,7 +99,12 @@ const es = {
   privacy: 'política de privacidad',
   submit: 'Apuntarme',
   sending: 'Enviando…',
-  ok: 'Apuntado. Te aviso cuando se abra la campaña.',
+  ok: 'Gracias. Ya estás en la lista.',
+  okText: (m: string) => [
+    `Te escribiré a ${m} cuando se abra la campaña, y entonces decides. Todavía no hay fecha, así que puede pasar un tiempo.`,
+    'Mientras tanto, si conoces a alguien a quien le interese, pásale esta página. Cuantos más seamos, antes sale.',
+    `Si cambias de idea, escribe a ${EMAIL} y te borro.`,
+  ],
   invalid: 'Escribe un correo válido, por ejemplo nombre@correo.com.',
   needConsent: 'Marca la casilla para poder apuntarte.',
   error: `No se ha podido guardar. Inténtalo de nuevo o escribe a ${EMAIL}.`,
@@ -208,7 +213,12 @@ const en: typeof es = {
   privacy: 'privacy policy',
   submit: 'Sign me up',
   sending: 'Sending…',
-  ok: 'You’re on the list. I’ll let you know when the campaign opens.',
+  ok: 'Thank you. You’re on the list.',
+  okText: (m: string) => [
+    `I’ll write to ${m} when the campaign opens, and you decide then. There’s no date yet, so it may take a while.`,
+    'In the meantime, if you know someone who might like it, pass this page on. The more of us there are, the sooner it happens.',
+    `If you change your mind, write to ${EMAIL} and I’ll remove you.`,
+  ],
   invalid: 'Enter a valid email, for example name@mail.com.',
   needConsent: 'Tick the box to sign up.',
   error: `It couldn’t be saved. Try again or write to ${EMAIL}.`,
@@ -254,6 +264,11 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
       .catch(() => {})
   }, [])
 
+  // El formulario se encoge al terminar: se lleva la vista al agradecimiento.
+  useEffect(() => {
+    if (status === 'ok') document.getElementById('apuntarse')?.scrollIntoView({ block: 'start' })
+  }, [status])
+
   async function onSubmit(e: FormEvent) {
     e.preventDefault()
     const value = email.trim()
@@ -275,7 +290,7 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
 
   const goJoin = () => document.getElementById('apuntarse')?.scrollIntoView({ behavior: 'smooth' })
   const euros = (n: number) => (lang === 'es' ? `${String(n).replace(/\B(?=(\d{3})+$)/g, '.')} €` : `€${n.toLocaleString('en-GB')}`)
-  const msg = status === 'idle' || status === 'sending' ? '' : t[status]
+  const msg = status === 'idle' || status === 'sending' || status === 'ok' ? '' : t[status]
 
   return (
     <div className="pai-page">
@@ -381,6 +396,14 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
 
         <section className="article-sec" id="apuntarse">
           <h2>{t.joinTitle}</h2>
+          {status === 'ok' ? (
+            <div className="pai-thanks" role="status">
+              <p className="pai-thanks-h">{t.ok}</p>
+              {t.okText(email.trim()).map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+          ) : (
           <form className="pai-form" onSubmit={onSubmit} noValidate>
             <p>{t.joinIntro}</p>
             <fieldset>
@@ -405,13 +428,14 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
                 {t.consent} <a href="#privacidad">{t.privacy}</a>.
               </label>
             </div>
-            <button type="submit" className="btn btn-primary" disabled={status === 'sending' || status === 'ok'}>
+            <button type="submit" className="btn btn-primary" disabled={status === 'sending'}>
               {status === 'sending' ? t.sending : t.submit}
             </button>
             <p id="pai-status" className="pai-status" role="status" aria-live="polite">
               {msg}
             </p>
           </form>
+          )}
         </section>
 
         <section className="article-sec">

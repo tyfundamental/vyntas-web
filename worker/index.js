@@ -20,14 +20,30 @@ async function leer(env) {
   return json({ total: await contar(env.LISTA) })
 }
 
+const NOMBRES = {
+  apoyo: 'Apoyo (10 €)',
+  prueba: 'Prueba, 3 meses (29 €)',
+  anual: 'Un año (59 €)',
+  pionero: 'Pionero (99 €)',
+  equipo: 'Equipo (249 €)',
+}
+
 async function avisar(env, email, plan) {
   if (!env.CORREO) return
   try {
     await env.CORREO.send({
       from: 'web@avisos.vyntas.com',
       to: 'ceo@vyntas.com',
-      subject: 'Nuevo apuntado a la IA privada',
-      text: `Correo: ${email}\nLe interesa: ${plan}`,
+      replyTo: email,
+      subject: `Nuevo apuntado a la IA privada: ${email}`,
+      text: [
+        'Se ha apuntado una persona nueva a la lista de la IA privada.',
+        '',
+        `Correo: ${email}`,
+        `Le interesa: ${NOMBRES[plan]}`,
+        '',
+        'No ha pagado nada. Si respondes a este mensaje, le escribes directamente a esa persona.',
+      ].join('\n'),
     })
   } catch (e) {
     console.error('No se pudo enviar el aviso', e?.code ?? e?.message)

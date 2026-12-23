@@ -1613,3 +1613,12 @@ body:has(.pai-page) {
     grid-template-columns: 1fr 1fr;
   }
 }
+.pai-thanks {
+  display: grid;
+  gap: 14px;
+}
+.pai .pai-thanks-h {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}

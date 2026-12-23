@@ -113,7 +113,6 @@ const es = {
   faqTitle: 'Preguntas',
   faq: [
     { h: '¿Qué quiere decir sin censura?', p: 'Que ninguna empresa decide qué temas son incómodos para ti. El único límite es la ley, no la opinión de nadie.' },
-    { h: '¿Podré hacer imágenes de personas reales?', p: 'No para desnudarlas ni para hacerlas pasar por lo que no son. Con lo que inventes tú, libertad.' },
     { h: '¿Sustituye a un psicólogo o a un médico?', p: 'No. Sirve para ordenar ideas y perder el miedo a preguntar. Para lo serio, un profesional.' },
     { h: '¿En qué punto está?', p: 'Están hechos el diseño y el presupuesto. Lo siguiente es el prototipo.' },
     { h: '¿Pago algo ahora?', p: 'No. Esto es una lista de interesados. Si no hay gente suficiente, el proyecto no arranca y no debes nada.' },
@@ -230,7 +229,6 @@ const en: typeof es = {
   faqTitle: 'Questions',
   faq: [
     { h: 'What does uncensored mean?', p: 'That no company decides which topics are too uncomfortable for you. The only limit is the law, not anyone’s opinion.' },
-    { h: 'Can I make images of real people?', p: 'Not to undress them or to pass them off as something they’re not. With what you invent, you’re free.' },
     { h: 'Does it replace a therapist or a doctor?', p: 'No. It helps you sort out your thoughts and lose the fear of asking. For serious matters, see a professional.' },
     { h: 'Where does it stand?', p: 'The design and the budget are done. The prototype comes next.' },
     { h: 'Do I pay anything now?', p: 'No. This is a list of interested people. If there aren’t enough, the project doesn’t start and you owe nothing.' },

@@ -1323,7 +1323,7 @@ a {
 }
 @media (min-width: 760px) {
   .article-sec .pai-path {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .pai-path li {
     border-top: 0;
@@ -1334,15 +1334,12 @@ a {
   }
   .pai-data {
     grid-template-columns: 1fr 1fr;
-    gap: 48px;
+    gap: 36px 48px;
   }
 }
 .work-row dd a {
   color: var(--cobalt);
   text-underline-offset: 4px;
-}
-.pai ul {
-  list-style: disc;
 }
 .pai-data h3 {
   margin-top: 6px;

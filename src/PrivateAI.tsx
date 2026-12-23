@@ -4,83 +4,61 @@ import Newsletter from './Newsletter'
 const es = {
   back: 'Volver al inicio',
   kicker: 'Proyecto en preparación',
-  title: 'Una IA abierta y privada, en servidores en España',
-  lead: 'Quiero montar un chat con modelos de inteligencia artificial abiertos, alojado en España y pensado desde el principio para no guardar tus conversaciones.',
-  cta: 'Quiero probarla cuando salga',
+  title: 'Una IA potente que no guarda tus conversaciones',
+  lead: 'Los mejores modelos abiertos en un chat sencillo, alojado en servidores en España. Hablas con libertad y lo que dices se queda contigo.',
+  cta: 'Quiero ser de los primeros',
   subject: 'Quiero probar la IA privada de Vyntas',
-  pathTitle: 'Qué pasa con lo que escribes',
+  pathTitle: 'Privada por diseño',
   path: [
-    { h: 'Escribes', p: 'El historial, si lo quieres, se queda en tu dispositivo.' },
-    { h: 'Se filtra', p: 'Un filtro automático bloquea en el momento lo que es ilegal.' },
-    { h: 'Responde', p: 'Un modelo abierto genera la respuesta en un servidor en España.' },
-    { h: 'Se borra', p: 'Al terminar, el texto desaparece del servidor. No queda copia que leer después.' },
+    { h: 'Preguntas', p: 'Tu historial se queda en tu dispositivo, no en el nuestro.' },
+    { h: 'Responde', p: 'Un modelo abierto trabaja para ti en un servidor en España.' },
+    { h: 'Se borra', p: 'Al terminar, la conversación desaparece del servidor.' },
   ],
-  pathNote: 'Así está diseñado el servicio. Todavía no está en marcha.',
-  whyTitle: 'Por qué hacerla',
+  whyTitle: 'Qué la hace distinta',
   why: [
-    'Cuando usas un asistente de IA en la nube, le cuentas cosas de tu trabajo, de tu salud o de tu familia a una empresa que decide cuánto tiempo las guarda. Los modelos abiertos permiten otra cosa: instalarlos en máquinas propias y decidir uno mismo qué se conserva.',
-    'También quiero que trate al usuario como a un adulto: que hable de temas polémicos o incómodos sin dar sermones, con el límite puesto en la ley.',
+    { h: 'Conversaciones que no se guardan', p: 'Ni para leerlas ni para entrenar modelos. Solo se conserva lo necesario para llevar tu cuenta: tus datos de acceso, los pagos y cuánto usas el servicio.' },
+    { h: 'Te trata como a un adulto', p: 'Habla de temas polémicos, incómodos o complicados sin sermones y sin dar rodeos.' },
+    { h: 'Tú eliges el modelo', p: 'Varios modelos abiertos en un mismo sitio, para no depender de una sola empresa.' },
+    { h: 'Hecha en España', p: 'Servidores aquí, atención en español y las garantías de privacidad europeas.' },
   ],
-  dataTitle: 'Qué se guardará y qué no',
-  noH: 'No se guardará',
-  no: ['Lo que escribes', 'Lo que responde la IA', 'Ninguna conversación para entrenar modelos'],
-  yesH: 'Sí se guardará',
-  yes: ['Los datos de tu cuenta', 'Los pagos', 'Cuánto has usado el servicio, sin el contenido'],
-  limitsTitle: 'Límites',
-  limits: [
-    'Solo para mayores de 18 años.',
-    'Empezará solo con texto, sin generar imágenes ni vídeo.',
-    'No ayudará con nada ilegal. Que sea privada no significa que valga todo.',
-    'Se equivocará a veces, como cualquier IA. Siempre sabrás que hablas con una máquina.',
-  ],
-  stateTitle: 'En qué punto está',
+  stateTitle: 'Ayuda a ponerla en marcha',
   state: [
-    'Ahora mismo hay un diseño y un presupuesto. Lo siguiente es un prototipo que se pueda enseñar funcionando.',
-    'Para pagar los servidores preparo una campaña de financiación colectiva. Quien aporte recibirá uso del servicio. Aún no hay fecha, y no se admite dinero por ninguna otra vía.',
+    'El diseño y el presupuesto están hechos, y lo siguiente es el prototipo. Para pagar los servidores preparo una campaña de financiación colectiva: quien participe recibirá acceso al servicio.',
+    'Déjame tu correo y te aviso el día que abra.',
   ],
-  who: 'Detrás está Daniel Malagón, físico y doctor en Ingeniería Electrónica.',
+  who: 'Detrás está Daniel Malagón, físico y doctor en Ingeniería Electrónica, que ha investigado en el CSIC, el CERN y la Universidad de Oporto.',
   whoLink: 'Ver trayectoria',
+  small: 'Servicio en preparación, para mayores de 18 años y sujeto a condiciones de uso.',
 }
 
 const en: typeof es = {
   back: 'Back to home',
   kicker: 'Project in preparation',
-  title: 'An open, private AI on servers in Spain',
-  lead: 'I want to build a chat with open artificial intelligence models, hosted in Spain and designed from the start not to store your conversations.',
-  cta: 'I want to try it when it’s out',
+  title: 'A powerful AI that doesn’t store your conversations',
+  lead: 'The best open models in a simple chat, hosted on servers in Spain. You speak freely, and what you say stays with you.',
+  cta: 'I want to be among the first',
   subject: 'I want to try the Vyntas private AI',
-  pathTitle: 'What happens to what you write',
+  pathTitle: 'Private by design',
   path: [
-    { h: 'You write', p: 'Your history, if you want one, stays on your device.' },
-    { h: 'It’s filtered', p: 'An automatic filter blocks illegal requests on the spot.' },
-    { h: 'It answers', p: 'An open model generates the reply on a server in Spain.' },
-    { h: 'It’s erased', p: 'When it finishes, the text is gone from the server. No copy is left to read later.' },
+    { h: 'You ask', p: 'Your history stays on your device, not ours.' },
+    { h: 'It answers', p: 'An open model works for you on a server in Spain.' },
+    { h: 'It’s erased', p: 'When it finishes, the conversation is gone from the server.' },
   ],
-  pathNote: 'This is how the service is designed. It is not running yet.',
-  whyTitle: 'Why build it',
+  whyTitle: 'What makes it different',
   why: [
-    'When you use a cloud AI assistant, you tell things about your work, your health or your family to a company that decides how long to keep them. Open models allow something else: running them on your own machines and deciding what is kept.',
-    'I also want it to treat users as adults: to discuss controversial or uncomfortable topics without lecturing, with the limit set by the law.',
+    { h: 'Conversations that aren’t stored', p: 'Not to read them, not to train models. Only what’s needed to run your account is kept: your login details, payments and how much you use the service.' },
+    { h: 'It treats you as an adult', p: 'It discusses controversial, uncomfortable or difficult topics without lecturing or dodging.' },
+    { h: 'You choose the model', p: 'Several open models in one place, so you don’t depend on a single company.' },
+    { h: 'Made in Spain', p: 'Servers here, and European privacy safeguards.' },
   ],
-  dataTitle: 'What will and won’t be stored',
-  noH: 'Won’t be stored',
-  no: ['What you write', 'What the AI answers', 'Any conversation to train models'],
-  yesH: 'Will be stored',
-  yes: ['Your account details', 'Payments', 'How much you used the service, without the content'],
-  limitsTitle: 'Limits',
-  limits: [
-    'Adults over 18 only.',
-    'It will start with text only, with no image or video generation.',
-    'It won’t help with anything illegal. Private doesn’t mean anything goes.',
-    'It will sometimes be wrong, like any AI. You will always know you’re talking to a machine.',
-  ],
-  stateTitle: 'Where it stands',
+  stateTitle: 'Help get it started',
   state: [
-    'Right now there is a design and a budget. Next comes a prototype that can be shown working.',
-    'To pay for the servers I’m preparing a crowdfunding campaign. Backers will receive use of the service. There is no date yet, and no money is accepted any other way.',
+    'The design and the budget are done, and the prototype comes next. To pay for the servers I’m preparing a crowdfunding campaign: everyone who takes part will get access to the service.',
+    'Leave me your email and I’ll let you know the day it opens.',
   ],
-  who: 'Behind it is Daniel Malagón, physicist with a PhD in Electronic Engineering.',
+  who: 'Behind it is Daniel Malagón, a physicist with a PhD in Electronic Engineering who has done research at CSIC, CERN and the University of Porto.',
   whoLink: 'See background',
+  small: 'Service in preparation, for adults over 18 and subject to terms of use.',
 }
 
 export default function PrivateAI({ lang }: { lang: Lang }) {
@@ -112,45 +90,18 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
               </li>
             ))}
           </ol>
-          <p className="article-small">{t.pathNote}</p>
         </section>
 
         <section className="article-sec">
           <h2>{t.whyTitle}</h2>
-          {t.why.map((p) => (
-            <p key={p}>{p}</p>
-          ))}
-        </section>
-
-        <section className="article-sec">
-          <h2>{t.dataTitle}</h2>
           <div className="pai-data">
-            <div>
-              <h3>{t.noH}</h3>
-              <ul>
-                {t.no.map((x) => (
-                  <li key={x}>{x}</li>
-                ))}
-              </ul>
-            </div>
-            <div>
-              <h3>{t.yesH}</h3>
-              <ul>
-                {t.yes.map((x) => (
-                  <li key={x}>{x}</li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <section className="article-sec">
-          <h2>{t.limitsTitle}</h2>
-          <ul>
-            {t.limits.map((x) => (
-              <li key={x}>{x}</li>
+            {t.why.map((w) => (
+              <div key={w.h}>
+                <h3>{w.h}</h3>
+                <p>{w.p}</p>
+              </div>
             ))}
-          </ul>
+          </div>
         </section>
 
         <section className="article-sec">
@@ -161,6 +112,12 @@ export default function PrivateAI({ lang }: { lang: Lang }) {
           <p>
             {t.who} <a href="#fundador">{t.whoLink}</a>.
           </p>
+          <div className="actions">
+            <a className="btn btn-primary" href={mailto(t.subject)}>
+              {t.cta}
+            </a>
+          </div>
+          <p className="article-small">{t.small}</p>
         </section>
       </article>
       <Newsletter lang={lang} />

@@ -285,7 +285,7 @@ export const legal: Record<'aviso' | 'privacidad', LegalDoc> = {
         h: 'Con quién se comparten',
         p: [
           'Con el proveedor del servicio de newsletter, que actúa como encargado del tratamiento. No vendemos ni cedemos tus datos a terceros.',
-          'La lista de la IA privada se guarda en Cloudflare, que aloja este sitio y actúa como encargado del tratamiento. Puede implicar transferencias fuera de la Unión Europea con las garantías previstas en la normativa.',
+          'La lista de la IA privada se almacena en Cloudflare, en su zona de la Unión Europea, aunque puede procesarse de forma temporal fuera de ella. Cloudflare aloja este sitio y actúa como encargado del tratamiento.',
         ],
       },
       {

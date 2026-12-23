@@ -16,3 +16,7 @@ npm run dev
 - Estructura: `src/App.tsx`
 - Gráfico del osciloscopio de la portada: `src/Trace.tsx`
 - Estilos y colores: `src/index.css`
+
+## Lista de la IA privada
+- Código: `worker/index.js`. Configuración: `wrangler.jsonc`.
+- Los correos se ven en Cloudflare: Storage & databases, Workers KV, `vyntas-lista-ia`.

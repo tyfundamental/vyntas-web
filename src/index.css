@@ -1344,3 +1344,6 @@ a {
 .pai-data h3 {
   margin-top: 6px;
 }
+.article-sec .actions .btn-primary {
+  color: var(--white);
+}

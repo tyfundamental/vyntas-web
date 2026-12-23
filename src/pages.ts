@@ -261,7 +261,7 @@ export const legal: Record<'aviso' | 'privacidad', LegalDoc> = {
   },
   privacidad: {
     title: 'Política de privacidad',
-    updated: 'Última actualización: octubre de 2026',
+    updated: 'Última actualización: diciembre de 2026',
     blocks: [
       {
         h: 'Responsable del tratamiento',
@@ -272,6 +272,7 @@ export const legal: Record<'aviso' | 'privacidad', LegalDoc> = {
         p: [
           'Newsletter: tu dirección de correo, para enviarte los análisis y novedades de Vyntas. Puedes darte de baja en cualquier momento desde el enlace que incluye cada envío.',
           'Contacto: los datos que incluyas en tu correo, para responderte.',
+          'Lista de la IA privada: tu correo, la opción que elijas, el idioma y la fecha, para avisarte sobre ese proyecto y saber cuánto interés hay. Los borramos cuando lo pidas o, como máximo, seis meses después de que el proyecto se lance o se descarte.',
         ],
       },
       {
@@ -284,6 +285,7 @@ export const legal: Record<'aviso' | 'privacidad', LegalDoc> = {
         h: 'Con quién se comparten',
         p: [
           'Con el proveedor del servicio de newsletter, que actúa como encargado del tratamiento. No vendemos ni cedemos tus datos a terceros.',
+          'La lista de la IA privada se guarda en Cloudflare, que aloja este sitio y actúa como encargado del tratamiento. Puede implicar transferencias fuera de la Unión Europea con las garantías previstas en la normativa.',
         ],
       },
       {

@@ -1306,8 +1306,8 @@ body:has(.pai-page) {
   border-bottom: 0;
 }
 .pai h1 {
-  font-size: clamp(2.3rem, 6vw, 4.4rem);
-  max-width: 13ch;
+  font-size: clamp(2.3rem, 5.4vw, 4rem);
+  max-width: 15ch;
   letter-spacing: -0.035em;
 }
 .pai .article-kicker {
@@ -1340,28 +1340,24 @@ body:has(.pai-page) {
   line-height: 1.6;
   letter-spacing: 0;
 }
-.pai .pai-path,
-.pai .pai-data {
+.pai .pai-rows {
   list-style: none;
   padding: 0;
   margin: 0;
   display: grid;
   gap: 0;
 }
-.pai .pai-path li,
-.pai .pai-data > div {
+.pai .pai-rows li {
   display: grid;
   gap: 4px 32px;
   padding-block: 18px;
   max-width: none;
   border-bottom: 1px solid var(--line);
 }
-.pai .pai-path li:first-child,
-.pai .pai-data > div:first-child {
+.pai .pai-rows li:first-child {
   padding-top: 0;
 }
-.pai .pai-path li:last-child,
-.pai .pai-data > div:last-child {
+.pai .pai-rows li:last-child {
   border-bottom: 0;
 }
 .pai h3 {
@@ -1377,8 +1373,7 @@ body:has(.pai-page) {
   .pai .article-sec > :not(h2) {
     grid-column: 2;
   }
-  .pai .pai-path li,
-  .pai .pai-data > div {
+  .pai .pai-rows li {
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 }
@@ -1399,4 +1394,160 @@ body:has(.pai-page) {
 }
 .pai-page .nl-form > label {
   font-weight: 500;
+}
+.pai-text,
+.pai-form,
+.pai-intro {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  min-width: 0;
+}
+.pai-intro {
+  gap: 24px;
+}
+.pai-panel {
+  border-top: 1px solid var(--ink);
+  padding-top: 20px;
+  min-width: 0;
+}
+.pai-panel dl,
+.pai-money {
+  margin: 0;
+}
+.pai-panel dt {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.pai-panel dd {
+  margin: 0 0 18px;
+  color: var(--steel);
+}
+.pai-panel .btn {
+  width: 100%;
+  cursor: pointer;
+}
+.pai-panel .article-small {
+  margin-top: 10px;
+}
+.pai-count {
+  margin-bottom: 20px;
+}
+.pai-bar {
+  height: 4px;
+  margin-top: 8px;
+  background: var(--line);
+}
+.pai-bar span {
+  display: block;
+  height: 100%;
+  background: var(--ink);
+}
+.pai-money {
+  margin-top: 14px;
+}
+.pai-money div {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 11px;
+  border-top: 1px solid var(--line);
+}
+.pai-money dd {
+  margin: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.pai-form fieldset {
+  border: 0;
+  margin: 8px 0;
+  padding: 0;
+  min-width: 0;
+}
+.pai-form legend,
+.pai-label {
+  font-weight: 500;
+  padding: 0 0 8px;
+}
+.pai-label {
+  padding: 0;
+}
+.pai-plan {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr) auto;
+  gap: 2px 14px;
+  align-items: baseline;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+}
+.pai-plan input,
+.pai-consent input {
+  accent-color: var(--ink);
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  align-self: center;
+}
+.pai-plan-n,
+.pai-plan-e {
+  font-weight: 500;
+}
+.pai-plan-p {
+  grid-column: 2 / 4;
+  grid-row: 2;
+}
+.pai-email {
+  font: inherit;
+  width: 100%;
+  max-width: 460px;
+  padding: 12px 14px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--white);
+  color: var(--ink);
+}
+.pai-trap {
+  position: absolute;
+  left: -9999px;
+}
+.pai-consent {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.pai-consent input {
+  flex: none;
+  align-self: flex-start;
+  margin-top: 4px;
+}
+.pai-consent a {
+  text-decoration: underline;
+}
+.pai-form .btn {
+  justify-self: start;
+  cursor: pointer;
+}
+.pai-form .btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.pai-status {
+  min-height: 1.6em;
+  font-weight: 500;
+}
+@media (min-width: 860px) {
+  .pai .pai-head {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    column-gap: 64px;
+    align-items: end;
+  }
+  .pai-plan {
+    grid-template-columns: 20px minmax(0, 1fr) minmax(0, 2.4fr) auto;
+  }
+  .pai-plan-p {
+    grid-column: 3;
+    grid-row: 1;
+  }
 }

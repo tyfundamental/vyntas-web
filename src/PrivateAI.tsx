@@ -10,7 +10,7 @@ const es = {
   back: 'Volver al inicio',
   kicker: 'Proyecto en preparación',
   title: 'Pregúntale lo que no le preguntarías a nadie',
-  lead: 'Una IA sin censura y sin sermones, que olvida la conversación al terminar. Con modelos abiertos, en servidores en España.',
+  lead: 'Una IA para hablar sin censura y para crear imágenes con libertad. Olvida la conversación al terminar. Con modelos abiertos, en servidores en España.',
   facts: [
     { h: '57.000 €', p: 'para ponerla en marcha y mantenerla un año' },
     { h: '950 personas', p: 'hacen falta para conseguirlo' },
@@ -33,6 +33,7 @@ const es = {
         { h: 'Tu gente', p: 'La discusión con tu pareja, el jefe que no te traga, el mensaje que no sabes cómo contestar.' },
         { h: 'Lo que da vergüenza', p: 'La duda sobre el cuerpo, el dinero o el sexo que nunca has preguntado en voz alta.' },
         { h: 'Escribir', p: 'Historias con violencia, deseo y personajes despreciables, sin que nadie te las suavice.' },
+        { h: 'Crear imágenes', p: 'Un cartel, un retrato que no existe, la portada de tu novela, el monstruo que tienes en la cabeza.' },
         { h: 'Resolver', p: 'El papeleo, el código, la avería, el correo difícil. Lo de todos los días.' },
       ],
       note: 'La terapia y la compañía fueron el primer uso de la IA en 2026, según el estudio de Marc Zao-Sanders sobre más de 12.000 casos.',
@@ -50,6 +51,7 @@ const es = {
       list: [
         { h: 'Conversaciones que no se guardan', p: 'Ni para leerlas ni para entrenar modelos. Solo se conservan tus datos de acceso, los pagos y cuánto usas el servicio.' },
         { h: 'Modelos sin censura', p: 'Versiones a las que se les ha quitado la costumbre de negarse, dar rodeos y moralizar. Responden donde otros cambian de tema.' },
+        { h: 'Imágenes con libertad creativa', p: 'Personajes y escenas inventados por ti, también lo oscuro y lo raro, sin filtros que se asusten de todo. Llegarán después del chat de texto.' },
         { h: 'Modelos abiertos', p: 'Publicados para que cualquiera los descargue y los examine. Podrás elegir entre varios, y se añadirán otros más potentes según crezca el proyecto.' },
       ],
     },
@@ -111,6 +113,7 @@ const es = {
   faqTitle: 'Preguntas',
   faq: [
     { h: '¿Qué quiere decir sin censura?', p: 'Que ninguna empresa decide qué temas son incómodos para ti. El único límite es la ley, no la opinión de nadie.' },
+    { h: '¿Podré hacer imágenes de personas reales?', p: 'No para desnudarlas ni para hacerlas pasar por lo que no son. Con lo que inventes tú, libertad.' },
     { h: '¿Sustituye a un psicólogo o a un médico?', p: 'No. Sirve para ordenar ideas y perder el miedo a preguntar. Para lo serio, un profesional.' },
     { h: '¿En qué punto está?', p: 'Están hechos el diseño y el presupuesto. Lo siguiente es el prototipo.' },
     { h: '¿Pago algo ahora?', p: 'No. Esto es una lista de interesados. Si no hay gente suficiente, el proyecto no arranca y no debes nada.' },
@@ -124,7 +127,7 @@ const en: typeof es = {
   back: 'Back to home',
   kicker: 'Project in preparation',
   title: 'Ask it what you wouldn’t ask anyone',
-  lead: 'An uncensored AI that doesn’t lecture and forgets the conversation when it ends. With open models, on servers in Spain.',
+  lead: 'An AI for uncensored conversation and for creating images freely. It forgets the conversation when it ends. With open models, on servers in Spain.',
   facts: [
     { h: '€57,000', p: 'to launch it and run it for a year' },
     { h: '950 people', p: 'are needed to get there' },
@@ -147,6 +150,7 @@ const en: typeof es = {
         { h: 'Your people', p: 'The argument with your partner, the boss who can’t stand you, the message you don’t know how to answer.' },
         { h: 'The embarrassing stuff', p: 'The question about your body, money or sex that you’ve never asked out loud.' },
         { h: 'Writing', p: 'Stories with violence, desire and despicable characters, with nobody toning them down.' },
+        { h: 'Creating images', p: 'A poster, a portrait of someone who doesn’t exist, your novel’s cover, the monster in your head.' },
         { h: 'Getting things done', p: 'Paperwork, code, a breakdown, a difficult email. Everyday things.' },
       ],
       note: 'Therapy and companionship were the top use of AI in 2026, according to Marc Zao-Sanders’ study of more than 12,000 cases.',
@@ -164,6 +168,7 @@ const en: typeof es = {
       list: [
         { h: 'Conversations that aren’t stored', p: 'Not to read them, not to train models. Only your login details, payments and how much you use the service are kept.' },
         { h: 'Uncensored models', p: 'Versions with the habit of refusing, dodging and moralising removed. They answer where others change the subject.' },
+        { h: 'Images with creative freedom', p: 'Characters and scenes you invent, dark and strange ones included, without filters that panic at everything. They will come after the text chat.' },
         { h: 'Open models', p: 'Published so anyone can download and examine them. You’ll choose from several, with more powerful ones added as the project grows.' },
       ],
     },
@@ -225,6 +230,7 @@ const en: typeof es = {
   faqTitle: 'Questions',
   faq: [
     { h: 'What does uncensored mean?', p: 'That no company decides which topics are too uncomfortable for you. The only limit is the law, not anyone’s opinion.' },
+    { h: 'Can I make images of real people?', p: 'Not to undress them or to pass them off as something they’re not. With what you invent, you’re free.' },
     { h: 'Does it replace a therapist or a doctor?', p: 'No. It helps you sort out your thoughts and lose the fear of asking. For serious matters, see a professional.' },
     { h: 'Where does it stand?', p: 'The design and the budget are done. The prototype comes next.' },
     { h: 'Do I pay anything now?', p: 'No. This is a list of interested people. If there aren’t enough, the project doesn’t start and you owe nothing.' },
